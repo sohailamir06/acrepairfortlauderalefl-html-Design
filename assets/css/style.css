@@ -774,3 +774,15 @@ a[href^="tel:"] { white-space: nowrap; }
   .section:has(> .container > .prose--wide > .steps) > .split > .sidebar { order: 1; margin-top: var(--space-6); }
   .prose--wide:has(> .steps) { margin-top: var(--space-5); }
 }
+
+/* 22. Blog articles: tag chips, photos, tables and quotes inside the text ------------------------ */
+.tags span { display: inline-flex; align-items: center; gap: var(--space-1); padding: var(--space-1) var(--space-3); border-radius: var(--radius); background: var(--surface-050); border: 1px solid var(--line); font-size: 14px; }
+@media (max-width: 1099px) { .tags span { min-height: 40px; } }
+.prose figure { margin: var(--space-6) 0; }
+.prose figure img { display: block; width: auto; max-width: 100%; height: auto; margin: 0; }
+.prose blockquote { margin: var(--space-6) 0; padding: var(--space-4) var(--space-5); border-left: 4px solid var(--brand-teal); border-radius: 0 var(--radius) var(--radius) 0; background: var(--surface-050); }
+.prose blockquote > :last-child { margin-bottom: 0; }
+.prose table { display: block; width: 100%; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: var(--space-6) 0; font-size: 16px; }
+.prose td, .prose th { padding: var(--space-3); border: 1px solid var(--line); vertical-align: top; text-align: left; }
+.prose h4 { font-size: 19px; margin: var(--space-5) 0 var(--space-2); }
+.prose a { overflow-wrap: anywhere; }
