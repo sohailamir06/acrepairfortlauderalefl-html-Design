@@ -1,0 +1,54 @@
+/*
+Theme Name: AC Repair Fort Lauderdale
+Theme URI: https://www.acrepairfortlauderalefl.com/
+Author: AC Repair Fort Lauderdale
+Author URI: https://www.acrepairfortlauderalefl.com/
+Description: Custom theme for AC Repair Fort Lauderdale. The design itself is in assets/css/style.css; this file holds the theme details and the styles WordPress needs for its own classes. After activating, open Appearance > Site setup to import the pages, articles and menus.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: acrepairfortlauderdale
+Tags: one-column, two-columns, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, blog
+*/
+
+/* ---------- WordPress classes (not used by the imported content) ---------- */
+.screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.screen-reader-text:focus {
+  position: static !important;
+  width: auto;
+  height: auto;
+  margin: 0;
+  clip: auto;
+  white-space: normal;
+}
+.alignleft { float: left; margin: 0 var(--space-5, 24px) var(--space-4, 16px) 0; }
+.alignright { float: right; margin: 0 0 var(--space-4, 16px) var(--space-5, 24px); }
+.aligncenter { display: block; margin-left: auto; margin-right: auto; }
+.wp-caption { max-width: 100%; }
+.wp-caption-text,
+.gallery-caption { font-size: .875em; color: var(--muted, #6b6b6b); margin-top: .5em; }
+.sticky, .bypostauthor { /* no special style */ }
+
+/* ---------- Comments (only shown when an article has comments switched on) ---------- */
+.comments { margin-top: var(--space-7, 48px); }
+.comments .comment-list { list-style: none; padding: 0; margin: 0 0 var(--space-6, 32px); }
+.comments .comment-list .children { list-style: none; padding-left: var(--space-5, 24px); }
+.comments .comment-body { padding: var(--space-4, 16px) 0; border-bottom: 1px solid var(--line, #e5e5e5); }
+.comments .comment-meta { font-size: .875em; margin-bottom: .5em; }
+.comments .comment-form p { margin: 0 0 var(--space-4, 16px); }
+.comments .comment-form label { display: block; font-weight: 700; margin-bottom: 4px; }
+.comments .comment-form input:not([type="submit"]):not([type="checkbox"]),
+.comments .comment-form textarea { width: 100%; }

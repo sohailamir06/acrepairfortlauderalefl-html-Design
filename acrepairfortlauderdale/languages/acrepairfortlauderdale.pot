@@ -1,0 +1,845 @@
+# Copyright (C) 2026 AC Repair Fort Lauderdale
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T09:48:51+00:00\n"
+"Project-Id-Version: AC Repair Fort Lauderdale 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/acrepairfortlauderdale\n"
+"X-Domain: acrepairfortlauderdale\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css:2
+#: style.css:4
+msgid "AC Repair Fort Lauderdale"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css:3
+#: style.css:5
+msgid "https://www.acrepairfortlauderalefl.com/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "Custom theme for AC Repair Fort Lauderdale. The design itself is in assets/css/style.css; this file holds the theme details and the styles WordPress needs for its own classes. After activating, open Appearance > Site setup to import the pages, articles and menus."
+msgstr ""
+
+#: 404.php:16
+msgid "Error 404"
+msgstr ""
+
+#: 404.php:17
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:18
+msgid "The page you are looking for has moved or no longer exists. Go back to the home page, read the blog, or call us 24x7."
+msgstr ""
+
+#: 404.php:20
+msgid "Go to the home page"
+msgstr ""
+
+#. translators: %s: phone number
+#: 404.php:21
+#: footer.php:58
+#: header.php:38
+#: header.php:51
+#: single.php:98
+#: template-parts/sos.php:19
+#, php-format
+msgid "Call %s"
+msgstr ""
+
+#: archive.php:20
+#: index.php:25
+#: search.php:21
+msgid "Articles"
+msgstr ""
+
+#. translators: %s: number of comments
+#: comments.php:20
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: footer.php:24
+msgid "About us"
+msgstr ""
+
+#: footer.php:29
+msgid "Services"
+msgstr ""
+
+#: footer.php:33
+msgid "Latest posts"
+msgstr ""
+
+#: footer.php:37
+msgid "Contact info"
+msgstr ""
+
+#. translators: 1: year, 2: site name
+#: footer.php:49
+#, php-format
+msgid "Copyright © %1$s %2$s. All Rights Reserved."
+msgstr ""
+
+#. translators: %s: phone number
+#: footer.php:59
+msgid "Back to top"
+msgstr ""
+
+#: header.php:18
+msgid "Skip to content"
+msgstr ""
+
+#. translators: %s: site name
+#: header.php:28
+#, php-format
+msgid "%s — home"
+msgstr ""
+
+#: header.php:31
+msgid "Main"
+msgstr ""
+
+#: header.php:36
+msgid "Free Estimate"
+msgstr ""
+
+#. translators: %s: phone number
+#: header.php:39
+msgid "Open menu"
+msgstr ""
+
+#: header.php:44
+msgid "Menu"
+msgstr ""
+
+#: header.php:47
+msgid "Close menu"
+msgstr ""
+
+#: header.php:49
+msgid "Mobile"
+msgstr ""
+
+#. translators: %s: phone number
+#: header.php:50
+#: single.php:99
+#: template-parts/sos.php:20
+msgid "Request a Free Estimate"
+msgstr ""
+
+#. translators: 1: blog heading, 2: page number
+#: home.php:21
+#, php-format
+msgid "%1$s – Page %2$d"
+msgstr ""
+
+#. translators: 1: page number, 2: number of pages, 3: blog intro
+#: home.php:23
+#: inc/seo.php:81
+#, php-format
+msgid "Page %1$d of %2$d. %3$s"
+msgstr ""
+
+#. translators: %d: page number
+#: home.php:26
+msgid "All articles"
+msgstr ""
+
+#: home.php:26
+#, php-format
+msgid "All articles – page %d"
+msgstr ""
+
+#: inc/blog.php:75
+msgid "Outdoor AC unit beside a brick wall"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "AC Repair theme"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "Phone, address and hours"
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Top bar and social links"
+msgstr ""
+
+#: inc/customizer.php:98
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:99
+msgid "Estimate form"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Blog page"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "Phone number (as shown)"
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "Phone number for call links (digits, with country code)"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "Street address"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "City"
+msgstr ""
+
+#: inc/customizer.php:117
+msgid "State"
+msgstr ""
+
+#: inc/customizer.php:118
+msgid "ZIP code"
+msgstr ""
+
+#: inc/customizer.php:119
+msgid "Hours (footer)"
+msgstr ""
+
+#: inc/customizer.php:120
+msgid "Top bar: left text"
+msgstr ""
+
+#: inc/customizer.php:121
+msgid "Top bar: text before the phone number"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "Facebook page address (leave empty to hide)"
+msgstr ""
+
+#: inc/customizer.php:123
+msgid "X (Twitter) address (leave empty to hide)"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "Show the RSS feed icon"
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "About text"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Send estimate requests to this email address"
+msgstr ""
+
+#: inc/customizer.php:127
+msgid "Heading"
+msgstr ""
+
+#: inc/customizer.php:128
+msgid "Intro text"
+msgstr ""
+
+#: inc/customizer.php:129
+msgid "Articles on page 1, after the latest article"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Articles on the next pages"
+msgstr ""
+
+#: inc/customizer.php:168
+msgid "Photo (leave empty for the theme photo)"
+msgstr ""
+
+#: inc/form.php:21
+msgid "Air conditioning repair"
+msgstr ""
+
+#: inc/form.php:22
+msgid "AC maintenance"
+msgstr ""
+
+#: inc/form.php:23
+msgid "Emergency AC repair"
+msgstr ""
+
+#: inc/form.php:24
+msgid "Air duct cleaning"
+msgstr ""
+
+#: inc/form.php:25
+msgid "Heat pump repair"
+msgstr ""
+
+#: inc/form.php:26
+#: inc/form.php:190
+msgid "Other"
+msgstr ""
+
+#. translators: %s: phone number
+#: inc/form.php:42
+#, php-format
+msgid "Thank you. Your request has been sent and we will contact you soon. For emergencies call %s."
+msgstr ""
+
+#: inc/form.php:44
+msgid "Please enter your name and phone number."
+msgstr ""
+
+#: inc/form.php:46
+msgid "Please check your email address."
+msgstr ""
+
+#. translators: %s: phone number
+#: inc/form.php:49
+#, php-format
+msgid "This page was open too long. Please reload it and send the form again, or call %s."
+msgstr ""
+
+#. translators: %s: phone number
+#: inc/form.php:52
+#, php-format
+msgid "Too many requests were sent. Please wait a few minutes, or call %s."
+msgstr ""
+
+#. translators: %s: phone number
+#: inc/form.php:55
+#, php-format
+msgid "Sorry, your request could not be sent. Please call %s."
+msgstr ""
+
+#: inc/form.php:70
+msgid "Request a free estimate"
+msgstr ""
+
+#: inc/form.php:98
+msgid "Leave this empty"
+msgstr ""
+
+#: inc/form.php:100
+msgid "Name"
+msgstr ""
+
+#: inc/form.php:101
+#: inc/form.php:280
+#: inc/form.php:314
+msgid "Phone"
+msgstr ""
+
+#: inc/form.php:104
+#: inc/form.php:281
+#: inc/form.php:315
+msgid "Email"
+msgstr ""
+
+#: inc/form.php:105
+#: inc/form.php:316
+msgid "Service needed"
+msgstr ""
+
+#: inc/form.php:107
+msgid "How can we help?"
+msgstr ""
+
+#: inc/form.php:108
+msgid "Send request"
+msgstr ""
+
+#: inc/form.php:109
+msgid "Fields marked"
+msgstr ""
+
+#: inc/form.php:109
+msgid "are required. For emergencies call"
+msgstr ""
+
+#: inc/form.php:195
+msgid "New request from the website"
+msgstr ""
+
+#: inc/form.php:196
+msgid "Name:"
+msgstr ""
+
+#: inc/form.php:197
+msgid "Phone:"
+msgstr ""
+
+#: inc/form.php:198
+msgid "Email:"
+msgstr ""
+
+#: inc/form.php:198
+msgid "not given"
+msgstr ""
+
+#: inc/form.php:199
+msgid "Service needed:"
+msgstr ""
+
+#: inc/form.php:200
+msgid "Sent from:"
+msgstr ""
+
+#: inc/form.php:201
+msgid "Message:"
+msgstr ""
+
+#: inc/form.php:201
+msgid "none"
+msgstr ""
+
+#: inc/form.php:226
+msgid "Website estimate request"
+msgstr ""
+
+#: inc/form.php:247
+#: inc/form.php:359
+msgid "Estimate requests"
+msgstr ""
+
+#: inc/form.php:248
+#: inc/form.php:249
+msgid "Estimate request"
+msgstr ""
+
+#: inc/form.php:250
+msgid "Search requests"
+msgstr ""
+
+#: inc/form.php:251
+msgid "No requests yet."
+msgstr ""
+
+#: inc/form.php:279
+msgid "Name and service"
+msgstr ""
+
+#: inc/form.php:282
+msgid "Emailed"
+msgstr ""
+
+#: inc/form.php:300
+msgid "No (check mail settings)"
+msgstr ""
+
+#: inc/form.php:300
+msgid "Yes"
+msgstr ""
+
+#: inc/form.php:311
+msgid "Contact details"
+msgstr ""
+
+#: inc/form.php:317
+msgid "Sent from"
+msgstr ""
+
+#: inc/form.php:357
+msgid "Some estimate requests could not be emailed, so this site's email sending is not working. The requests are kept here:"
+msgstr ""
+
+#: inc/importer.php:19
+#: inc/importer.php:84
+msgid "Site setup"
+msgstr ""
+
+#: inc/importer.php:36
+msgid "AC Repair Fort Lauderdale theme: import the pages, articles and menus of the site in one step."
+msgstr ""
+
+#: inc/importer.php:38
+msgid "Open Site setup"
+msgstr ""
+
+#: inc/importer.php:75
+msgid "Importing… please keep this page open."
+msgstr ""
+
+#: inc/importer.php:76
+msgid "Finished. Your site is ready."
+msgstr ""
+
+#: inc/importer.php:77
+msgid "View the site"
+msgstr ""
+
+#: inc/importer.php:78
+msgid "The import stopped with an error. You can run it again: finished parts are kept."
+msgstr ""
+
+#: inc/importer.php:86
+msgid "The site content has been imported. You can run the import again at any time: what already exists is kept unless you tick \"Update\"."
+msgstr ""
+
+#: inc/importer.php:88
+msgid "This creates everything the HTML site had, so the WordPress site looks and works the same:"
+msgstr ""
+
+#. translators: %d: number of pages
+#: inc/importer.php:90
+#, php-format
+msgid "%d pages (Home, the three service pages, Contact Us, Client Testimonials and Blog). Each section of a page is a Custom HTML block you can edit."
+msgstr ""
+
+#. translators: %d: number of pages
+#: inc/importer.php:91
+#, php-format
+msgid "%d blog articles with their dates, tags and photos (the photos go into the Media Library)."
+msgstr ""
+
+#. translators: %d: number of articles
+#: inc/importer.php:92
+msgid "The main menu and the two footer menus, the home page and the blog page settings."
+msgstr ""
+
+#: inc/importer.php:95
+msgid "Your account may not save full HTML (unfiltered_html), so the page sections would lose their forms, icons and maps. Please ask a super admin to run the import."
+msgstr ""
+
+#: inc/importer.php:98
+msgid "Set permalinks to \"Post name\" (/air-conditioning/, /contact-us/ …), the same addresses as the live site. Recommended."
+msgstr ""
+
+#: inc/importer.php:99
+msgid "Move the WordPress sample post (\"Hello world!\") and \"Sample Page\" to the trash."
+msgstr ""
+
+#: inc/importer.php:100
+msgid "Set the site title to \"AC Repair Fort Lauderdale\" (used in the footer and browser tabs)."
+msgstr ""
+
+#: inc/importer.php:101
+msgid "Update pages and articles that already exist with the theme's original content (your changes to them are replaced)."
+msgstr ""
+
+#: inc/importer.php:102
+msgid "Import site content"
+msgstr ""
+
+#: inc/importer.php:139
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: inc/importer.php:190
+msgid "Permalinks set to \"Post name\"."
+msgstr ""
+
+#: inc/importer.php:194
+msgid "Site title set."
+msgstr ""
+
+#. translators: %s: title
+#: inc/importer.php:203
+#, php-format
+msgid "Moved \"%s\" to the trash."
+msgstr ""
+
+#: inc/importer.php:213
+msgid "Category \"Blog\" ready."
+msgstr ""
+
+#. translators: %s: page title
+#: inc/importer.php:237
+#, php-format
+msgid "Page \"%s\" already exists, kept."
+msgstr ""
+
+#. translators: %s: page title
+#: inc/importer.php:267
+#, php-format
+msgid "Page \"%s\" updated."
+msgstr ""
+
+#: inc/importer.php:267
+#, php-format
+msgid "Page \"%s\" created."
+msgstr ""
+
+#: inc/importer.php:273
+msgid "Home page and blog page set (Settings > Reading)."
+msgstr ""
+
+#. translators: 1: photos done, 2: all photos
+#: inc/importer.php:348
+#, php-format
+msgid "Photos: %1$d of %2$d."
+msgstr ""
+
+#. translators: 1: articles done, 2: all articles
+#: inc/importer.php:431
+#, php-format
+msgid "Articles: %1$d of %2$d."
+msgstr ""
+
+#: inc/importer.php:449
+msgid "Main menu"
+msgstr ""
+
+#: inc/importer.php:451
+#: inc/nav.php:142
+msgid "Home"
+msgstr ""
+
+#: inc/importer.php:452
+#: inc/importer.php:462
+#: inc/nav.php:135
+#: inc/nav.php:143
+msgid "Air Conditioning"
+msgstr ""
+
+#: inc/importer.php:453
+#: inc/importer.php:463
+#: inc/nav.php:136
+#: inc/nav.php:144
+msgid "Air Duct Cleaning"
+msgstr ""
+
+#: inc/importer.php:454
+#: inc/importer.php:464
+#: inc/nav.php:137
+#: inc/nav.php:145
+msgid "Heat Pump Repair"
+msgstr ""
+
+#: inc/importer.php:455
+#: inc/importer.php:466
+#: inc/nav.php:139
+#: inc/nav.php:146
+msgid "Blog"
+msgstr ""
+
+#: inc/importer.php:456
+#: inc/nav.php:147
+msgid "Contact Us"
+msgstr ""
+
+#: inc/importer.php:460
+msgid "Footer services"
+msgstr ""
+
+#: inc/importer.php:465
+#: inc/nav.php:138
+msgid "Client Testimonials"
+msgstr ""
+
+#: inc/importer.php:470
+msgid "Footer bottom line"
+msgstr ""
+
+#: inc/importer.php:471
+#: inc/nav.php:163
+msgid "Contact us"
+msgstr ""
+
+#. translators: %s: menu name
+#: inc/importer.php:481
+#, php-format
+msgid "Menu \"%s\" already exists, kept."
+msgstr ""
+
+#. translators: %s: menu name
+#: inc/importer.php:508
+#, php-format
+msgid "Menu \"%s\" created."
+msgstr ""
+
+#: inc/importer.php:533
+msgid "All done."
+msgstr ""
+
+#: inc/meta-boxes.php:41
+msgid "Search engine"
+msgstr ""
+
+#: inc/meta-boxes.php:56
+msgid "Title in search results and the browser tab"
+msgstr ""
+
+#: inc/meta-boxes.php:58
+msgid "Leave empty to use the page title."
+msgstr ""
+
+#: inc/meta-boxes.php:61
+msgid "Description in search results"
+msgstr ""
+
+#: inc/meta-boxes.php:63
+msgid "About 150 characters. Leave empty to use the excerpt."
+msgstr ""
+
+#. translators: %d: page number
+#: inc/seo.php:44
+#, php-format
+msgid " – Page %d"
+msgstr ""
+
+#: inc/setup.php:37
+msgid "Main menu (header and mobile menu)"
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Footer: Services"
+msgstr ""
+
+#: inc/setup.php:39
+msgid "Footer: bottom line"
+msgstr ""
+
+#: inc/template-tags.php:98
+msgid "Facebook"
+msgstr ""
+
+#: inc/template-tags.php:101
+msgid "X (Twitter)"
+msgstr ""
+
+#: inc/template-tags.php:104
+msgid "RSS feed"
+msgstr ""
+
+#: inc/template-tags.php:178
+msgid "Read more"
+msgstr ""
+
+#: inc/template-tags.php:264
+msgid "« Prev"
+msgstr ""
+
+#: inc/template-tags.php:274
+msgid "Next »"
+msgstr ""
+
+#: inc/template-tags.php:276
+msgid "Blog pages"
+msgstr ""
+
+#: inc/template-tags.php:286
+msgid "This page has no content yet."
+msgstr ""
+
+#: inc/template-tags.php:288
+msgid "Import the site content in Appearance > Site setup."
+msgstr ""
+
+#. translators: %s: search words
+#: search.php:18
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: single.php:57
+#: template-parts/post-list.php:27
+msgid "AC repair blog"
+msgstr ""
+
+#. translators: %d: minutes
+#: single.php:59
+#: template-parts/post-list.php:43
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: minutes
+#: single.php:59
+msgid "Category:"
+msgstr ""
+
+#: single.php:74
+msgid "More articles"
+msgstr ""
+
+#: single.php:76
+msgid "‹ Previous article"
+msgstr ""
+
+#: single.php:79
+msgid "Next article ›"
+msgstr ""
+
+#: single.php:88
+msgid "Article tools"
+msgstr ""
+
+#: single.php:90
+#: single.php:91
+msgid "In this article"
+msgstr ""
+
+#: single.php:96
+msgid "Get a free estimate"
+msgstr ""
+
+#: single.php:97
+msgid "Our team is available 24x7. Call now or send us your details."
+msgstr ""
+
+#: single.php:109
+#: template-parts/post-list.php:53
+msgid "From the blog"
+msgstr ""
+
+#: single.php:109
+msgid "Related articles"
+msgstr ""
+
+#: single.php:110
+msgid "View all articles"
+msgstr ""
+
+#: template-parts/post-list.php:36
+#: template-parts/post-list.php:41
+msgid "Latest article"
+msgstr ""
+
+#: template-parts/post-list.php:45
+msgid "Read article"
+msgstr ""
+
+#: template-parts/post-list.php:63
+msgid "No articles found."
+msgstr ""
+
+#: template-parts/sos.php:15
+msgid "24x7 emergency repair service"
+msgstr ""
+
+#: template-parts/sos.php:16
+msgid "AC broken down? We are available 24x7."
+msgstr ""
+
+#. translators: %s: phone number
+#: template-parts/sos.php:17
+#, php-format
+msgid "For more details you can always call us at %s, all 24x7, and hire our AC services."
+msgstr ""
+
+#: template-parts/sos.php:23
+msgid "Technician in a yellow helmet repairing an outdoor AC unit"
+msgstr ""
+
+#. Template Name of the theme
+#: template-sections.php:3
+msgid "Design sections (full width)"
+msgstr ""
