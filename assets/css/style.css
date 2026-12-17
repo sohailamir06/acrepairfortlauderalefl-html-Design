@@ -41,7 +41,7 @@
   --fs-h3-lg: clamp(26px, 1.4vw + 18px, 34px);
   --fs-h3: clamp(21px, .5vw + 18px, 24px);
   --fs-body: 17px;
-  --fs-lead: clamp(16px, .4vw + 14px, 19px);
+  --fs-lead: clamp(17px, .4vw + 14px, 19px);
   --fs-small: 14px;
   --fs-eyebrow: 16px;
   --fs-button: 16px;
@@ -655,10 +655,13 @@ a.deal:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px
   .card:hover { transform: none; }
 }
 
-/* phones: offers one below the other, and equal, full-width buttons */
+/* phones: offers two in a row, and equal, full-width buttons */
 .checklist--warn.checklist--cards li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 @media (max-width: 559px) {
-  .deals { gap: var(--space-3); }
+  .deals { grid-template-columns: 1fr 1fr; gap: 10px; }   /* two offers in each row */
+  .deal--notice, .deal--call { grid-column: 1 / -1; }      /* full width, after the offers */
+  .deal--notice { order: 1; }
+  .deal--call { order: 2; }
   .btn-row > .btn, .sos__actions > .btn, .sos__actions > a { width: 100%; justify-content: center; }
 }
 
@@ -722,7 +725,7 @@ a[href^="tel:"] { white-space: nowrap; }
   .steps li { padding: var(--space-5); }
   .steps h3 { display: flex; align-items: center; min-height: 44px; padding-left: 60px; margin-bottom: var(--space-3) !important; }
 }
-@media (max-width: 429px) { h1, h2, h3 { text-wrap: pretty; } }
+@media (max-width: 359px) { h1, h2, h3 { text-wrap: pretty; } }
 @media (max-width: 359px) {
   .topbar__inner { gap: var(--space-4); }
   .topbar__tag { font-size: 12px; gap: 4px; }
@@ -759,3 +762,15 @@ a[href^="tel:"] { white-space: nowrap; }
 
 /* phones: less empty space between a section heading and its cards */
 @media (max-width: 559px) { .rest__head:has(+ .deals) { margin-bottom: var(--space-5); } }
+@media (max-width: 559px) {
+  .callout { padding: var(--space-5); }
+  .callout .btn { width: 100%; justify-content: center; }
+}
+/* Air duct page, phones and tablets: the steps follow their own text, the help boxes come after them */
+@media (max-width: 1023px) {
+  .section:has(> .container > .prose--wide > .steps) { display: flex; flex-direction: column; }
+  .section:has(> .container > .prose--wide > .steps) > .split { display: contents; }
+  .section:has(> .container > .prose--wide > .steps) > .split > * { width: 100%; max-width: none; padding: 0 var(--gutter); }
+  .section:has(> .container > .prose--wide > .steps) > .split > .sidebar { order: 1; margin-top: var(--space-6); }
+  .prose--wide:has(> .steps) { margin-top: var(--space-5); }
+}
