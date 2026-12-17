@@ -46,26 +46,59 @@
     });
   }
 
-  /* Estimate / contact forms: basic validation.
-     The forms are not connected to email yet — WordPress will connect them
-     through the chosen form plugin. Until then a message explains this. */
+  /* Home banner: the text stays still and the photos change, non-stop.
+     The effect itself is in style.css (hero-reveal, hero-zoom). Visitors who turn
+     animations off on their device keep the first photo. */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-hero]'), function (hero) {
+    var DELAY = 5000;                    // time between photo changes (ms)
+    var photos = hero.querySelectorAll('.hero__img');
+    var current = 0;
+    if (photos.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    function change() {
+      var from = photos[current], next = (current + 1) % photos.length, to = photos[next];
+      Array.prototype.forEach.call(photos, function (p) { p.classList.remove('is-prev'); });
+      from.classList.remove('is-active', 'is-entering');
+      from.classList.add('is-prev');
+      to.classList.add('is-active', 'is-entering');
+      current = next;
+    }
+    setInterval(function () {
+      var to = photos[(current + 1) % photos.length];
+      if (!document.hidden && to.complete && to.naturalWidth) change();   // never reveal a half-loaded photo
+    }, DELAY);
+  });
+
+  /* Estimate / contact forms: check the fields, then send them to send-form.php,
+     which emails the request. The result is shown under the form. */
   Array.prototype.forEach.call(document.querySelectorAll('form[data-estimate-form]'), function (form) {
+    var status = form.querySelector('.form__status');
+    var button = form.querySelector('[type="submit"]');
+    var failText = 'Sorry, your request could not be sent. Please call 954-606-5434.';
+    var show = function (text) {
+      status.textContent = text;
+      status.classList.add('is-visible');
+    };
     form.addEventListener('submit', function (e) {
+      e.preventDefault();
       var ok = true;
-      Array.prototype.forEach.call(form.querySelectorAll('[required]'), function (f) {
-        var bad = !f.value.trim() || (f.type === 'email' && f.value && !/^\S+@\S+\.\S+$/.test(f.value));
+      Array.prototype.forEach.call(form.querySelectorAll('[required], [type="email"]'), function (f) {
+        var value = f.value.trim();
+        var bad = (f.required && !value) || (f.type === 'email' && value && !/^\S+@\S+\.\S+$/.test(value));
         f.setAttribute('aria-invalid', bad ? 'true' : 'false');
         if (bad && ok) { f.focus(); ok = false; }
       });
-      if (!ok) { e.preventDefault(); return; }
-      if (form.getAttribute('action') === '#') {
-        e.preventDefault();
-        var status = form.querySelector('.form__status');
-        if (status) {
-          status.textContent = 'Thank you. This form is not connected yet — please call 954-606-5434 for your free estimate.';
-          status.classList.add('is-visible');
-        }
-      }
+      if (!ok) { show('Please check the highlighted fields.'); return; }
+      button.disabled = true;
+      show('Sending…');
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          show(d.message || failText);
+          if (d.ok) form.reset();
+        })
+        .catch(function () { show(failText); })
+        .then(function () { button.disabled = false; });
     });
   });
 

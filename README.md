@@ -23,7 +23,7 @@ Open `index.html` in a browser. Pages link to each other by file name; in WordPr
 - Content is the live site's existing copy. Headings were only re-cased (e.g. "air Conditioning" → "Air Conditioning", "24 * 7" → "24/7").
 - Images are stored locally in `assets/images/` (`brands/`, `coupons/`, `promos/`), downloaded from the live site. Only the JSON-LD structured data keeps absolute live image URLs, as search engines require.
 - Blog posts other than the two included, and blog pages 2–14, link to the live site.
-- The forms are not connected to email yet. They check the required fields and then ask the visitor to call; in WordPress they are replaced by the chosen form plugin.
+- The forms post to `send-form.php`, which emails support@acrepairfortlauderalefl.com (change the address at the top of that file). It needs hosting with PHP and working mail, so it does not send when the pages are opened as local files. If the site moves into WordPress, use the form plugin instead.
 - The FAQ answers are taken from existing site content; the owner should approve them before launch.
 - Testimonials: the homepage section is commented out and testimonials.html shows a "coming soon" panel until genuine reviews are supplied.
 - The map is pointed at 1010 Seminole Dr Unit 409 (the live embed is centred far west of Fort Lauderdale).
